@@ -1,5 +1,7 @@
 # Emergence Institute — The Red Horizon Fellowship
 
+Live site: [https://emergence.institute](https://emergence.institute)
+
 Static site for the **Red Horizon Fellowship**, a speculative-fiction + biosecurity
 program of the **Emergence Institute**. Fellows write the biotech catastrophe that has not
 happened yet, red-team it, and build the countermeasure at the bench — then publish the
@@ -50,7 +52,14 @@ To collect real submissions, set the `FELLOWSHIP_ENDPOINT` constant near the top
 ## Deploy
 
 Push the default branch. The host serves it. A `.nojekyll` file keeps `assets/` and the path
-routes serving cleanly.
+routes serving cleanly on GitHub Pages.
+
+`netlify.toml` adds security headers on Netlify: `X-Frame-Options`, `X-Content-Type-Options`,
+`Referrer-Policy`, and `Permissions-Policy`. It sets no build command and no redirects.
+
+## License
+
+MIT. Copyright 2026 Elliot Roth. See [LICENSE](LICENSE).
 
 ## Safety note
 

@@ -1,0 +1,12 @@
+# Static site. Files are served from the repository root.
+# No build command and no redirect rules — do not add either here
+# unless the host configuration is meant to change with them.
+# Security headers apply to every response, including HTML and assets.
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
